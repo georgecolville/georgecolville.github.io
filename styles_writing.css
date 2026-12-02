@@ -68,7 +68,7 @@ body {
 /* ANIMATION */
 
 
-.writings_container {
+.writing_container {
   display: flex;
   justify-content: space-between;
   padding-bottom: 60px;
@@ -399,7 +399,7 @@ body {
   #circle_blue {
     display: none;
   }
-  .writings_container {
+  .writing_container {
     flex-direction: column;
     padding-bottom: 120px;
   }
